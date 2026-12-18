@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anas Mourad | Data Analytics Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid #1e293b;
+      margin-bottom: 2.5rem;
+    }
+    h1 { font-size: 2.4rem; color: #f8fafc; margin-bottom: 0.5rem; }
+    .subtitle { color: #38bdf8; font-size: 1.15rem; margin-bottom: 1rem; }
+    .bio { color: #94a3b8; max-width: 650px; margin-bottom: 1.5rem; }
+    .links a {
+      display: inline-block;
+      margin-right: 1rem;
+      padding: 0.5rem 1rem;
+      background: #1e293b;
+      color: #f8fafc;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      border: 1px solid #334155;
+    }
+    .links a:hover { background: #38bdf8; color: #0f172a; border-color: #38bdf8; }
+    h2 { font-size: 1.5rem; color: #f8fafc; margin-bottom: 1.2rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2.5rem; }
+    .skill-tag {
+      background: #1e293b;
+      border: 1px solid #334155;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { color: #f8fafc; margin-bottom: 0.6rem; font-size: 1.15rem; }
+    .card p { color: #94a3b8; font-size: 0.92rem; margin-bottom: 1rem; }
+    .card-tools { font-size: 0.8rem; color: #38bdf8; margin-bottom: 1rem; }
+    .card a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .card a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.85rem;
+      padding-top: 2rem;
+      border-top: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Anas Mourad</h1>
+      <div class="subtitle">Business Intelligence & Data Analytics Student @ GJU</div>
+      <p class="bio">
+        Based in Amman, Jordan. I enjoy cleaning messy datasets, designing relational databases,
+        and turning raw numbers into clear, actionable insights using Python and SQL.
+      </p>
+      <div class="links">
+        <a href="https://github.com/anasmorad006" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/anas-murad-580661344" target="_blank">LinkedIn</a>
+        <a href="mailto:anasmorad006@gmail.com">Email Me</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Skills & Tools</h2>
+      <div class="skills">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Pandas</span>
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">Database Design (ER)</span>
+        <span class="skill-tag">Data Cleaning</span>
+        <span class="skill-tag">Excel</span>
+        <span class="skill-tag">Business Statistics</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <div>
+            <h3>Superstore Data Cleaning & EDA</h3>
+            <p>
+              Cleaned and audited a 10,000+ row retail dataset—handling missing values, duplicates,
+              trailing spaces, and inconsistent categories—to analyze 2015 sales and profit trends.
+            </p>
+            <div class="card-tools">Python · Pandas · Google Colab</div>
+          </div>
+          <a href="https://github.com/anasmorad006" target="_blank">Coming Soon / View GitHub →</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Bank Database Design & SQL</h3>
+            <p>
+              Designed an Entity-Relationship (ER) schema for a banking system and implemented
+              normalized relational tables using SQL DDL and DML queries.
+            </p>
+            <div class="card-tools">SQL · ER Modeling · Relational DB</div>
+          </div>
+          <a href="https://github.com/anasmorad006" target="_blank">Coming Soon / View GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Anas Mourad · Built with GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
